@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">restclient</string>
+    <string name="json">JSON</string>
+    <string name="xml">XML</string>
+    <string name="ajouter_compte">Ajouter un compte</string>
+    <string name="modifier_compte">Modifier un compte</string>
+    <string name="solde">Solde</string>
+    <string name="type_compte">Type de compte</string>
+    <string name="courant">COURANT</string>
+    <string name="epargne">EPARGNE</string>
+    <string name="annuler">Annuler</string>
+    <string name="ajouter">Ajouter</string>
+    <string name="modifier">Modifier</string>
+    <string name="liste_comptes">Liste des comptes</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+</resources>
+
